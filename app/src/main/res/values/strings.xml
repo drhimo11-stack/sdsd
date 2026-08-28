@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Default (English) strings — these are the fallback for any device whose
+  language is not Arabic. Arabic users get the values-ar/strings.xml overrides.
+
+  ALL strings referenced from XML files (AndroidManifest.xml, xml/* configs,
+  layout/*.xml) MUST be defined here so the build can resolve them. Strings
+  referenced only from Kotlin code can also live here as fallbacks.
+-->
+<resources>
+    <!-- App identity -->
+    <string name="app_name">Shield</string>
+    <string name="app_tagline">Your digital fortress against harmful content — free forever</string>
+    <string name="app_version">Version 2.0 — Free</string>
+
+    <!-- Notification channels -->
+    <string name="channel_protection">Shield Protection</string>
+    <string name="channel_protection_desc">Keeps protection running in the background</string>
+    <string name="channel_blocked">Blocked attempts</string>
+    <string name="channel_blocked_desc">Shown on every block</string>
+    <string name="channel_tamper">Tamper alerts</string>
+    <string name="channel_tamper_desc">Shown when someone tries to disable protection</string>
+
+    <!-- Accessibility service (referenced from AndroidManifest.xml) -->
+    <string name="accessibility_service_label">Shield Protection</string>
+    <string name="accessibility_service_desc">Shield uses accessibility capabilities to block adult websites and apps on your phone. It also blocks specific websites and apps you add to your blocklist. Shield does not collect or send any information from your phone — all your data stays on your device.</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Welcome to Shield</string>
+    <string name="welcome_desc">Let\'s set up your protection. You will need to:
+        \n\n• Grant Accessibility permission (to block sites and content)
+        \n• Enable Device Admin (to prevent uninstalling the app)
+        \n• Create a PIN (to unlock Settings)</string>
+    <string name="welcome_btn_start">Start Setup</string>
+
+    <!-- Home -->
+    <string name="home_title">Shield — Protection Active</string>
+    <string name="home_status_protected">You are protected</string>
+    <string name="home_status_unprotected">Protection is off</string>
+    <string name="home_blocked_today">Blocks today: %1$d</string>
+    <string name="home_btn_activate">Activate Protection</string>
+    <string name="home_btn_deactivate">Stop Protection</string>
+    <string name="home_btn_deactivate_locked">Stop Protection (locked)</string>
+    <string name="home_btn_lock">Lock for N days</string>
+    <string name="home_btn_focus">Focus mode</string>
+    <string name="home_btn_blocklist">Blocklist</string>
+    <string name="home_btn_whitelist">Whitelist</string>
+    <string name="home_btn_stats">Stats</string>
+    <string name="home_btn_settings">Settings</string>
+    <string name="home_lock_remaining">Locked — remaining: %1$s</string>
+    <string name="home_lock_until">Ends at: %1$s</string>
+
+    <!-- Setup checklist -->
+    <string name="check_accessibility">Accessibility permission</string>
+    <string name="check_admin">Device admin</string>
+    <string name="check_pin">PIN code</string>
+    <string name="check_done">Done</string>
+    <string name="check_pending">Pending</string>
+
+    <!-- Pin -->
+    <string name="pin_setup_title">Create PIN</string>
+    <string name="pin_setup_desc">This PIN will be required to access Settings. It cannot be recovered if you forget it.</string>
+    <string name="pin_confirm">Confirm PIN</string>
+    <string name="pin_verify_title">Enter PIN</string>
+    <string name="pin_wrong">Wrong PIN. Attempts left: %1$d</string>
+    <string name="pin_locked_out">Settings temporarily locked. Try again in %1$d minutes</string>
+    <string name="pin_error_length">PIN must be at least 4 digits</string>
+    <string name="pin_error_mismatch">PINs do not match</string>
+    <string name="pin_use_fingerprint">Use fingerprint instead</string>
+
+    <!-- Biometric -->
+    <string name="biometric_title">Fingerprint verification</string>
+    <string name="biometric_subtitle">Use your fingerprint to access Shield settings</string>
+    <string name="biometric_failed">Verification failed</string>
+    <string name="biometric_error">Fingerprint error: %1$s</string>
+
+    <!-- Lock setup -->
+    <string name="lock_setup_title">Lock Duration</string>
+    <string name="lock_setup_desc">Choose how many days protection will stay active and cannot be stopped. From 1 to 365 days.</string>
+    <string name="lock_days_hint">Number of days (1-365)</string>
+    <string name="lock_btn_activate">Lock Protection</string>
+    <string name="lock_active_until">Locked until: %1$s</string>
+    <string name="lock_remaining">Remaining: %1$s</string>
+    <string name="lock_invalid_input">Please enter a valid number between 1 and 365</string>
+    <string name="lock_active_now">Protection is locked</string>
+
+    <!-- Focus mode -->
+    <string name="focus_title">Focus mode</string>
+    <string name="focus_desc">Set a daily time window where all apps except the allowed list (calls, SMS) will be blocked.</string>
+    <string name="focus_start">Start (hour)</string>
+    <string name="focus_end">End (hour)</string>
+    <string name="focus_repeat">Repeat</string>
+    <string name="focus_allowed_apps">Allowed apps</string>
+    <string name="focus_btn_save">Save Focus mode</string>
+    <string name="focus_active">Focus mode active: %1$s to %2$s</string>
+
+    <!-- Blocklist -->
+    <string name="blocklist_title">Blocklist</string>
+    <string name="blocklist_global">Built-in items</string>
+    <string name="blocklist_user">User-added items</string>
+    <string name="blocklist_add_keyword">Add keyword or domain</string>
+    <string name="blocklist_add_hint">e.g. porn or facebook.com</string>
+    <string name="blocklist_btn_add">Add</string>
+    <string name="blocklist_empty">No items added yet</string>
+    <string name="blocklist_btn_remove">Remove</string>
+
+    <!-- Whitelist -->
+    <string name="whitelist_title">Whitelist</string>
+    <string name="whitelist_desc">Items here override the blocklist. Example: if you block \"adult\" but want to allow \"adult education\", add \"adult education\" here.</string>
+    <string name="whitelist_add_hint">Add keyword or domain to allow</string>
+
+    <!-- Stats -->
+    <string name="stats_title">Block statistics</string>
+    <string name="stats_today">Today: %1$d</string>
+    <string name="stats_week">Week: %1$d</string>
+    <string name="stats_total">Total: %1$d</string>
+    <string name="stats_top_blocked">Most blocked hosts</string>
+    <string name="stats_no_data">No data yet — will appear after the first block</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_protection">Protection</string>
+    <string name="settings_admin">Device admin</string>
+    <string name="settings_admin_enabled">Enabled — app is uninstall-protected</string>
+    <string name="settings_admin_disabled">Disabled</string>
+    <string name="settings_admin_open">Open admin settings</string>
+    <string name="settings_accessibility">Accessibility</string>
+    <string name="settings_accessibility_open">Open accessibility settings</string>
+    <string name="settings_accessibility_enabled">Enabled</string>
+    <string name="settings_accessibility_disabled">Disabled</string>
+
+    <string name="settings_block_yt_shorts">Block YouTube Shorts</string>
+    <string name="settings_block_ig_reels">Block Instagram Reels</string>
+    <string name="settings_block_ig_search">Block Instagram Search</string>
+    <string name="settings_block_telegram_search">Block Telegram Search</string>
+    <string name="settings_block_snapchat_stories">Block Snapchat Stories</string>
+    <string name="settings_block_whatsapp_channels">Block WhatsApp Channels</string>
+    <string name="settings_block_image_search">Block image &amp; video search</string>
+    <string name="settings_block_unsupported_browsers">Block unsupported browsers</string>
+    <string name="settings_auto_block_new_apps">Auto-block newly installed apps</string>
+
+    <string name="settings_custom_message">Custom block message</string>
+    <string name="settings_custom_message_desc">This message will appear at the top of the block screen</string>
+    <string name="settings_custom_message_hint">You are protected — stay away from this path</string>
+
+    <string name="settings_countdown">Countdown duration (seconds)</string>
+    <string name="settings_countdown_desc">How long the block screen shows before allowing Close (default 3 seconds)</string>
+
+    <string name="settings_redirect_url">Redirect URL</string>
+    <string name="settings_redirect_url_desc">When you tap Close on the block screen, this URL opens. Leave empty to go home.</string>
+    <string name="settings_redirect_url_hint">https://example.com</string>
+
+    <string name="settings_show_blocked_notifications">Block notifications</string>
+    <string name="settings_show_blocked_notifications_desc">Show a notification on every block</string>
+
+    <string name="settings_show_daily_quote">Daily quote on every block</string>
+    <string name="settings_show_daily_quote_desc">Show a verse, hadith, or wisdom quote on every block</string>
+
+    <string name="settings_fingerprint">Enable fingerprint</string>
+    <string name="settings_fingerprint_desc">Use fingerprint instead of PIN to access settings</string>
+
+    <string name="settings_change_pin">Change PIN</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_text">Shield 2.0 — free content blocker. Open source under the MIT license. Built with inspiration from BlockerHero\'s features but with an entirely independent implementation.</string>
+
+    <!-- Block overlay (referenced from layout/block_overlay.xml) -->
+    <string name="overlay_title">You are Protected</string>
+    <string name="overlay_subtitle">Shield is active</string>
+    <string name="overlay_why">Why Blocked?</string>
+    <string name="overlay_close">Close</string>
+    <string name="overlay_countdown">You can close in %1$d seconds</string>
+    <string name="overlay_reason_blocked_keyword">Blocked keyword detected: \"%1$s\"</string>
+    <string name="overlay_reason_blocked_app">This app is on your blocklist</string>
+    <string name="overlay_reason_unsupported_browser">Unsupported browser. Please use: Chrome, Firefox, Brave, Opera, DuckDuckGo, Vivaldi, Tor, Spin, Ecosia, Free Adblocker Browser, 1DM+, or Web Video Cast</string>
+    <string name="overlay_reason_yt_shorts">YouTube Shorts are blocked</string>
+    <string name="overlay_reason_ig_reels">Instagram Reels are blocked</string>
+    <string name="overlay_reason_ig_search">Instagram Search is blocked</string>
+    <string name="overlay_reason_telegram_search">Telegram Search is blocked</string>
+    <string name="overlay_reason_snapchat">Snapchat Stories are blocked</string>
+    <string name="overlay_reason_whatsapp">WhatsApp Channels are blocked</string>
+    <string name="overlay_reason_image_search">Image and video search is blocked</string>
+    <string name="overlay_reason_admin_settings">Device admin settings are blocked — Shield cannot be uninstalled while protection is active</string>
+
+    <!-- Quotes -->
+    <string name="quote_quran_prefix">Allah the Exalted said:</string>
+    <string name="quote_hadith_prefix">The Prophet ﷺ said:</string>
+    <string name="quote_general_prefix">Wisdom:</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Cancel</string>
+    <string name="common_save">Save</string>
+    <string name="common_back">Back</string>
+    <string name="common_continue">Continue</string>
+    <string name="common_ok">OK</string>
+    <string name="common_add">Add</string>
+    <string name="common_remove">Remove</string>
+    <string name="common_yes">Yes</string>
+    <string name="common_no">No</string>
+    <string name="common_enable">Enable</string>
+    <string name="common_disable">Disable</string>
+
+    <!-- Errors -->
+    <string name="error_cannot_disable_admin_while_locked">Cannot disable device admin while the lock period is active</string>
+    <string name="error_lock_active">Protection is locked until %1$s</string>
+    <string name="error_accessibility_not_enabled">Accessibility service is not enabled — protection will not work</string>
+</resources>

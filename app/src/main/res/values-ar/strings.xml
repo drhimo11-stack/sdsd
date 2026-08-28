@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App identity -->
+    <string name="app_name">درع</string>
+    <string name="app_tagline">حصنك الرقمي ضد المحتوى الضار — مجانًا للأبد</string>
+    <string name="app_version">الإصدار 2.0 — مجاني</string>
+
+    <!-- Notification channels -->
+    <string name="channel_protection">حماية درع</string>
+    <string name="channel_protection_desc">تبقي الحماية تعمل في الخلفية</string>
+    <string name="channel_blocked">محاولات الحجب</string>
+    <string name="channel_blocked_desc">تظهر عند كل محاولة حجب</string>
+    <string name="channel_tamper">تنبيهات التلاعب</string>
+    <string name="channel_tamper_desc">تظهر عند محاولة إيقاف الحماية</string>
+
+    <!-- Accessibility service -->
+    <string name="accessibility_service_label">حماية درع</string>
+    <string name="accessibility_service_desc">يستخدم درع إمكانية الوصول لحظر المواقع الإباحية والمحتوى الضار على هاتفك. كما يحظر تطبيقات ومواقع معينة في قائمتك السوداء. لا يجمع درع أي معلومات من هاتفك ولا يرسلها إلى أي خادم — كل بياناتك تبقى على هاتفك.</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">مرحبًا بك في درع</string>
+    <string name="welcome_desc">لنبدأ بإعداد حمايتك. ستحتاج إلى:
+        \n\n• منح إذن إمكانية الوصول (لحظر المواقع والمحتوى)
+        \n• تفعيل مسؤول الجهاز (لمنع حذف التطبيق)
+        \n• إنشاء رمز PIN (لإلغاء قفل الإعدادات)</string>
+    <string name="welcome_btn_start">ابدأ الإعداد</string>
+
+    <!-- Home screen -->
+    <string name="home_title">درع — الحماية مفعّلة</string>
+    <string name="home_status_protected">أنت محمي الآن</string>
+    <string name="home_status_unprotected">الحماية متوقفة</string>
+    <string name="home_blocked_today">محاولات الحجب اليوم: %1$d</string>
+    <string name="home_btn_activate">تفعيل الحماية</string>
+    <string name="home_btn_deactivate">إيقاف الحماية</string>
+    <string name="home_btn_deactivate_locked">إيقاف الحماية (مقفل)</string>
+    <string name="home_btn_lock">قفل لعدة أيام</string>
+    <string name="home_btn_focus">وضع التركيز</string>
+    <string name="home_btn_blocklist">القائمة السوداء</string>
+    <string name="home_btn_whitelist">القائمة البيضاء</string>
+    <string name="home_btn_stats">الإحصائيات</string>
+    <string name="home_btn_settings">الإعدادات</string>
+    <string name="home_lock_remaining">مقفل — الوقت المتبقي: %1$s</string>
+    <string name="home_lock_until">ينتهي في: %1$s</string>
+
+    <!-- Setup checklist -->
+    <string name="check_accessibility">إذن إمكانية الوصول</string>
+    <string name="check_admin">مسؤول الجهاز</string>
+    <string name="check_pin">رمز PIN</string>
+    <string name="check_done">مكتمل</string>
+    <string name="check_pending">بانتظار</string>
+
+    <!-- Pin setup / verify -->
+    <string name="pin_setup_title">إنشاء رمز PIN</string>
+    <string name="pin_setup_desc">سيُطلب منك هذا الرمز للوصول إلى الإعدادات. لا يمكن استعادته إذا نسيت.</string>
+    <string name="pin_confirm">تأكيد الرمز</string>
+    <string name="pin_verify_title">أدخل رمز PIN</string>
+    <string name="pin_wrong">رمز PIN غير صحيح. المحاولات المتبقية: %1$d</string>
+    <string name="pin_locked_out">تم قفل الإعدادات مؤقتًا. حاول بعد %1$d دقيقة</string>
+    <string name="pin_error_length">الرمز يجب أن يكون 4 أرقام على الأقل</string>
+    <string name="pin_error_mismatch">الرمزان غير متطابقين</string>
+    <string name="pin_use_fingerprint">استخدام البصمة بدلاً من ذلك</string>
+
+    <!-- Biometric -->
+    <string name="biometric_title">التحقق بالبصمة</string>
+    <string name="biometric_subtitle">استخدم بصمتك للوصول إلى إعدادات درع</string>
+    <string name="biometric_failed">فشل التحقق</string>
+    <string name="biometric_error">خطأ في البصمة: %1$s</string>
+
+    <!-- Lock setup -->
+    <string name="lock_setup_title">مدة القفل</string>
+    <string name="lock_setup_desc">اختر عدد الأيام التي ستظل فيها الحماية مفعّلة ولا يمكن إيقافها. من 1 إلى 365 يوم.</string>
+    <string name="lock_days_hint">عدد الأيام (1-365)</string>
+    <string name="lock_btn_activate">قفل الحماية</string>
+    <string name="lock_active_until">مقفل حتى: %1$s</string>
+    <string name="lock_remaining">الوقت المتبقي: %1$s</string>
+    <string name="lock_invalid_input">الرجاء إدخال رقم صحيح بين 1 و 365</string>
+    <string name="lock_active_now">الحماية مقفلة</string>
+
+    <!-- Focus mode -->
+    <string name="focus_title">وضع التركيز</string>
+    <string name="focus_desc">حدد نافذة زمنية يومية يتم خلالها حظر جميع التطبيقات ما عدا القائمة المسموح بها (المكالمات والرسائل).</string>
+    <string name="focus_start">البداية (ساعة)</string>
+    <string name="focus_end">النهاية (ساعة)</string>
+    <string name="focus_repeat">التكرار</string>
+    <string name="focus_allowed_apps">التطبيقات المسموح بها</string>
+    <string name="focus_btn_save">حفظ وضع التركيز</string>
+    <string name="focus_active">وضع التركيز مفعّل: %1$s إلى %2$s</string>
+
+    <!-- Blocklist -->
+    <string name="blocklist_title">القائمة السوداء</string>
+    <string name="blocklist_global">العناصر الافتراضية</string>
+    <string name="blocklist_user">العناصر المضافة</string>
+    <string name="blocklist_add_keyword">أضف كلمة أو نطاق</string>
+    <string name="blocklist_add_hint">مثال: porn أو facebook.com</string>
+    <string name="blocklist_btn_add">إضافة</string>
+    <string name="blocklist_empty">لا توجد عناصر مضافة بعد</string>
+    <string name="blocklist_btn_remove">حذف</string>
+
+    <!-- Whitelist -->
+    <string name="whitelist_title">القائمة البيضاء</string>
+    <string name="whitelist_desc">العناصر هنا تتجاوز القائمة السوداء. مثال: إذا حظرت \"adult\" ولكن تريد السماح بـ \"adult education\"، أضف \"adult education\" هنا.</string>
+    <string name="whitelist_add_hint">أضف كلمة أو نطاق للسماح</string>
+
+    <!-- Stats -->
+    <string name="stats_title">إحصائيات الحجب</string>
+    <string name="stats_today">اليوم: %1$d</string>
+    <string name="stats_week">الأسبوع: %1$d</string>
+    <string name="stats_total">الإجمالي: %1$d</string>
+    <string name="stats_top_blocked">أكثر المواقع المحظورة</string>
+    <string name="stats_no_data">لا توجد بيانات بعد — ستظهر هنا بعد أول محاولة حجب</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_protection">الحماية</string>
+    <string name="settings_admin">مسؤول الجهاز</string>
+    <string name="settings_admin_enabled">مفعّل — التطبيق محمي من الحذف</string>
+    <string name="settings_admin_disabled">غير مفعّل</string>
+    <string name="settings_admin_open">فتح إعدادات المسؤول</string>
+    <string name="settings_accessibility">إمكانية الوصول</string>
+    <string name="settings_accessibility_open">فتح إعدادات إمكانية الوصول</string>
+    <string name="settings_accessibility_enabled">مفعّل</string>
+    <string name="settings_accessibility_disabled">غير مفعّل</string>
+
+    <string name="settings_block_yt_shorts">حظر YouTube Shorts</string>
+    <string name="settings_block_ig_reels">حظر Instagram Reels</string>
+    <string name="settings_block_ig_search">حظر بحث Instagram</string>
+    <string name="settings_block_telegram_search">حظر بحث Telegram</string>
+    <string name="settings_block_snapchat_stories">حظر Snapchat Stories</string>
+    <string name="settings_block_whatsapp_channels">حظر قنوات WhatsApp</string>
+    <string name="settings_block_image_search">حظر البحث عن الصور والفيديو</string>
+    <string name="settings_block_unsupported_browsers">حظر المتصفحات غير المدعومة</string>
+    <string name="settings_auto_block_new_apps">حظر التطبيقات المثبتة حديثًا تلقائيًا</string>
+
+    <string name="settings_custom_message">رسالة الحجب المخصصة</string>
+    <string name="settings_custom_message_desc">تظهر هذه الرسالة في أعلى شاشة الحجب</string>
+    <string name="settings_custom_message_hint">أنت محمي — ابتعد عن هذا الطريق</string>
+
+    <string name="settings_countdown">مدة العد التنازلي (ثوانٍ)</string>
+    <string name="settings_countdown_desc">مدة عرض شاشة الحجب قبل السماح بالإغلاق (افتراضي 3 ثوانٍ)</string>
+
+    <string name="settings_redirect_url">رابط إعادة التوجيه</string>
+    <string name="settings_redirect_url_desc">عند النقر على \"إغلاق\" في شاشة الحجب، يتم فتح هذا الرابط. اتركه فارغًا للعودة للرئيسية.</string>
+    <string name="settings_redirect_url_hint">https://example.com</string>
+
+    <string name="settings_show_blocked_notifications">إشعارات الحجب</string>
+    <string name="settings_show_blocked_notifications_desc">أظهر إشعارًا عند كل محاولة حجب</string>
+
+    <string name="settings_show_daily_quote">اقتباس يومي عند الحجب</string>
+    <string name="settings_show_daily_quote_desc">اعرض آية أو حديث أو حكمة عند كل محاولة محظورة</string>
+
+    <string name="settings_fingerprint">تفعيل البصمة</string>
+    <string name="settings_fingerprint_desc">استخدم البصمة بدلاً من PIN للوصول للإعدادات</string>
+
+    <string name="settings_change_pin">تغيير رمز PIN</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="settings_about_text">درع 2.0 — حاجب المحتوى المجاني. مفتوح المصدر تحت رخصة MIT. مبني بإلهام من ميزات BlockerHero لكن مع تنفيذ مستقل بالكامل.</string>
+
+    <!-- Block overlay -->
+    <string name="overlay_title">أنت محمي</string>
+    <string name="overlay_subtitle">درع يعمل الآن</string>
+    <string name="overlay_why">لماذا الحجب؟</string>
+    <string name="overlay_close">إغلاق</string>
+    <string name="overlay_countdown">يمكنك الإغلاق خلال %1$d ثانية</string>
+    <string name="overlay_reason_blocked_keyword">تم اكتشاف كلمة محظورة: \"%1$s\"</string>
+    <string name="overlay_reason_blocked_app">هذا التطبيق محظور في قائمتك السوداء</string>
+    <string name="overlay_reason_unsupported_browser">المتصفح الحالي غير مدعوم. الرجاء استخدام: Chrome, Firefox, Brave, Opera, DuckDuckGo, Vivaldi, Tor, Spin, Ecosia, Free Adblocker Browser, 1DM+, أو Web Video Cast</string>
+    <string name="overlay_reason_yt_shorts">مقاطع YouTube Shorts محظورة</string>
+    <string name="overlay_reason_ig_reels">مقاطع Instagram Reels محظورة</string>
+    <string name="overlay_reason_ig_search">بحث Instagram محظور</string>
+    <string name="overlay_reason_telegram_search">بحث Telegram محظور</string>
+    <string name="overlay_reason_snapchat">Snapchat Stories محظورة</string>
+    <string name="overlay_reason_whatsapp">قنوات WhatsApp محظورة</string>
+    <string name="overlay_reason_image_search">البحث عن الصور والفيديو محظور</string>
+    <string name="overlay_reason_admin_settings">إعدادات مسؤول الجهاز محظورة — لا يمكن حذف درع أثناء تفعيل الحماية</string>
+
+    <!-- Quotes -->
+    <string name="quote_quran_prefix">قال الله تعالى:</string>
+    <string name="quote_hadith_prefix">قال النبي ﷺ:</string>
+    <string name="quote_general_prefix">حكمة:</string>
+
+    <!-- Common -->
+    <string name="common_cancel">إلغاء</string>
+    <string name="common_save">حفظ</string>
+    <string name="common_back">رجوع</string>
+    <string name="common_continue">متابعة</string>
+    <string name="common_ok">حسنًا</string>
+    <string name="common_add">إضافة</string>
+    <string name="common_remove">حذف</string>
+    <string name="common_yes">نعم</string>
+    <string name="common_no">لا</string>
+    <string name="common_enable">تفعيل</string>
+    <string name="common_disable">تعطيل</string>
+
+    <!-- Errors -->
+    <string name="error_cannot_disable_admin_while_locked">لا يمكن إيقاف مسؤول الجهاز أثناء فترة القفل</string>
+    <string name="error_lock_active">الحماية مقفلة حتى %1$s</string>
+    <string name="error_accessibility_not_enabled">خدمة إمكانية الوصول غير مفعّلة — الحماية لن تعمل</string>
+</resources>

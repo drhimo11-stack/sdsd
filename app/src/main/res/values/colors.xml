@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="shield_primary">#1E3A5F</color>
+    <color name="shield_primary_dark">#0F1F33</color>
+    <color name="shield_accent">#FFB300</color>
+    <color name="shield_accent_dark">#E69A00</color>
+    <color name="shield_background">#F5F7FA</color>
+    <color name="shield_surface">#FFFFFF</color>
+    <color name="shield_surface_variant">#E8EDF3</color>
+    <color name="shield_success">#2E7D32</color>
+    <color name="shield_error">#C62828</color>
+    <color name="shield_warning">#F57C00</color>
+    <color name="shield_text_primary">#1A2333</color>
+    <color name="shield_text_secondary">#5A6878</color>
+    <color name="shield_on_primary">#FFFFFF</color>
+    <color name="shield_divider">#D9DEE5</color>
+    <color name="shield_overlay_bg">#FF0A0A0A</color>
+    <color name="shield_overlay_card">#FF313131</color>
+</resources>

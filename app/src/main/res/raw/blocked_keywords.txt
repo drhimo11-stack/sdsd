@@ -1,0 +1,112 @@
+# Shield 2.0 — Built-in blocklist (regex patterns)
+#
+# Each line is one regex pattern (Kotlin Regex syntax).
+# Lines starting with # are comments.
+# Patterns are matched CASE-INSENSITIVELY against any visible text on screen
+# (URL bar text, page text, search box contents, button labels, etc.)
+#
+# Format: a regex like "porn" matches anywhere — "pornhub", "pornography",
+# "free porn", etc. Use \b for word boundaries if you want exact matches.
+#
+# To add your own patterns, use the Blocklist screen inside the app —
+# user-added patterns are stored in the database and merged with this list
+# at runtime.
+#
+# ===================================================================
+
+# --- Core adult content keywords (matches anywhere) ---
+porn
+porno
+pornography
+xxx
+xnxx
+xvideos
+xhamster
+redtube
+tube8
+youporn
+pornhub
+spankbang
+eporner
+brazzers
+naughtyamerica
+realitykings
+playboy
+penthouse
+onlyfans
+chaturbate
+bongacams
+livejasmin
+stripchat
+myfreecams
+cam4
+camwhores
+escort
+hooker
+prostitute
+brothel
+milf
+cougar
+hentai
+rule34
+futanari
+bukkake
+creampie
+anal sex
+blowjob
+handjob
+cumshot
+orgasm
+masturbat
+clit
+dildo
+vibrator
+penis
+vagina
+fuck
+fucking
+slut
+whore
+horny
+swinger
+fetish
+bdsm
+bondage
+nude celebrit
+celebrity sex tape
+leaked nude
+sex tape
+sex video
+sex movie
+porn video
+porn movie
+adult video
+erotic
+erotica
+
+# --- Specific adult site domains (URL-bar matching) ---
+\.pornhub\.com
+\.xvideos\.com
+\.xnxx\.com
+\.xhamster\.com
+\.redtube\.com
+\.tube8\.com
+\.youporn\.com
+\.spankbang\.com
+\.eporner\.com
+\.brazzers\.com
+\.chaturbate\.com
+\.bongacams\.com
+\.livejasmin\.com
+\.stripchat\.com
+\.myfreecams\.com
+\.cam4\.com
+\.onlyfans\.com
+
+# --- Adult content CDNs / trackers ---
+\.trafficjunky\.com
+\.exoclick\.com
+\.juicyads\.com
+\.doubleclick\.net
+
+# ===================================================================

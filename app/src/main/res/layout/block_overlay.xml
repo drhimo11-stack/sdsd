@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Block overlay — full-screen black screen shown when something is blocked.
+  Uses only standard Android widgets (LinearLayout + ScrollView) to avoid
+  depending on ConstraintLayout's custom attributes.
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/shield_overlay_bg"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingTop="100dp"
+        android:paddingBottom="40dp"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp">
+
+        <!-- Shield icon -->
+        <ImageView
+            android:id="@+id/overlay_shield_icon"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/ic_shield"
+            android:contentDescription="@string/app_name" />
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/overlay_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:text="@string/overlay_title"
+            android:textColor="@color/shield_on_primary"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/overlay_subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:alpha="0.6"
+            android:text="@string/overlay_subtitle"
+            android:textColor="@color/shield_on_primary" />
+
+        <!-- Why Blocked? expand button -->
+        <Button
+            android:id="@+id/overlay_btn_why"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/shield_overlay_card"
+            android:text="@string/overlay_why"
+            android:textAllCaps="false"
+            android:textColor="@color/shield_on_primary" />
+
+        <!-- More info panel — hidden by default -->
+        <LinearLayout
+            android:id="@+id/overlay_more_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/overlay_card_bg"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/overlay_reason"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:textColor="@color/shield_on_primary"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/overlay_keyword"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_gravity="center"
+                android:textColor="@color/shield_accent"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/overlay_quote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:textColor="@color/shield_on_primary"
+                android:textSize="13sp"
+                android:textStyle="italic" />
+
+        </LinearLayout>
+
+        <!-- Spacer -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Countdown text -->
+        <TextView
+            android:id="@+id/overlay_countdown"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:textColor="@color/shield_text_secondary"
+            android:textSize="12sp" />
+
+        <!-- Close button -->
+        <Button
+            android:id="@+id/overlay_btn_close"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:backgroundTint="@color/shield_primary"
+            android:text="@string/overlay_close"
+            android:textColor="@color/shield_on_primary"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>
